@@ -1,0 +1,14 @@
+path: CSGO.v7-full-data-augment.yolov11
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['ct', 'ct_h', 't', 't_h']
+
+roboflow:
+  workspace: qddaichy-umich-edu
+  project: csgo-rtmpp
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/qddaichy-umich-edu/csgo-rtmpp/dataset/7

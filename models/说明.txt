@@ -1,0 +1,1 @@
+csgo_detect.pt：由yolo11s.pt 训练CSGO.v7-full-data-augment.yolov11 epochs=100得来
